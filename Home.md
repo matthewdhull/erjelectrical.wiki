@@ -9,3 +9,7 @@ The user can interact with the electrical system by energizing electrical buses 
 #### Development Notes
 
 ERJ Electrical is written in Objective-C and targeted for iPhone/iPodTouch devices. The app was in the iOS app store from 2010-2014. 
+
+#### Screenshots
+
+![Essential Power Configuration](https://github.com/matthewdhull/erjelectrical/blob/master/epc.png?raw=true)
